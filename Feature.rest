@@ -1,0 +1,51 @@
+- user
+	- login
+	- register user
+		{
+			name
+			phone
+			email
+			numberId
+			address
+			status
+		}
+	- detail user
+
+- master
+	- CRUD hotel / villa and CRUD room
+		{
+			idUser
+			name
+			address
+			type
+			district
+			guest
+			category
+			status
+			rooms [
+				{
+					name
+					guest
+					bedType
+					size
+					roomNumber
+					price
+					description
+					amnesties {
+						room {
+							tv
+							kitchen
+						}
+						bahtroom {
+							shower
+						}
+					}
+				}
+			]
+		}
+	- search hotel / villa
+
+- booking
+	- check available room
+	- booking
+	- print invoice
